@@ -49,57 +49,62 @@ GPA: 3.90/4.00
 
 ## Selected Projects
 
-### 1. Allocation of the First Supervisor for Students' Final Projects (2026)
+### 1. HR Analytics Dashboard for Workforce Monitoring Using Power BI
+* Data visualization · HR analytics · Dashboard*
+
+- Six-page dashboard built from a single Excel source, with drill-through to employee-level detail.
+
+### 2. Allocation of the First Supervisor for Students' Final Projects (2026)
 *Optimization · Text Similarity · Dashboard Development*
 
 - Developed a supervisor allocation system using Cosine Similarity and Genetic Algorithm, considering student preferences, research topics, and lecturer capacity constraints.
 
-### 2. Forecasting Non-Oil and Gas Export Value Using Long Short-Term Memory (2025)
+### 3. Forecasting Non-Oil and Gas Export Value Using Long Short-Term Memory (2025)
 *Deep Learning · Time Series Forecasting*
 
 - Developed an LSTM model to forecast non-oil and gas export value and optimized model training using the Adam optimizer.
 
-### 3. Modeling Public Perception of the Mayor of Bekasi Using Latent Dirichlet Allocation (2025)
+### 4. Modeling Public Perception of the Mayor of Bekasi Using Latent Dirichlet Allocation (2025)
 *NLP · Topic Modeling*
 
 - Analyzed YouTube comments using Latent Dirichlet Allocation (LDA) to identify dominant topics in public discussions about the mayor's performance.
 
-### 4. Revealing Interprovincial Divorce Patterns in Indonesia Using Spectral Clustering (2025)
+### 5. Revealing Interprovincial Divorce Patterns in Indonesia Using Spectral Clustering (2025)
 *Unsupervised Learning · Clustering*
 
 - Applied Spectral Clustering to identify groups of provinces based on divorce-related factors.
 
-### 5. Personality Classification Using Logistic Regression and Gradient Descent (2025)
+### 6. Personality Classification Using Logistic Regression and Gradient Descent (2025)
 *Classification · Machine Learning*
 
 - Built a logistic regression model to classify introverted and extroverted personalities and tuned hyperparameters using Grid Search.
 
-### 6. Forecasting Red Onion Prices in Papua Using Bayesian ARIMA (2025)
+### 7. Forecasting Red Onion Prices in Papua Using Bayesian ARIMA (2025)
 *Bayesian Modeling · Time Series · Web Scraping*
 
 - Collected daily price data from the National Food Agency and estimated Bayesian ARIMA model parameters using Markov Chain Monte Carlo (MCMC).
 
-### 7. Spatial Modeling of Poverty in Papua Using Geographically Weighted Regression and K-Means Clustering (2024)
+### 8. Spatial Modeling of Poverty in Papua Using Geographically Weighted Regression and K-Means Clustering (2024)
 *Spatial Analysis · Regression · Clustering*
 
 - Analyzed poverty-related factors across 514 districts and cities in Indonesia to explore regional patterns and spatial differences.
 
-### 8. Stroke Classification Using Binary Logistic Regression and XGBoost (2024)
+### 9. Stroke Classification Using Binary Logistic Regression and XGBoost (2024)
 *Classification · Machine Learning · Imbalanced Data*
 
 - Applied Synthetic Minority Over-sampling Technique (SMOTE) to address class imbalance in stroke classification.
 
-### 9. Analyzing Poverty Rates in North Sumatra Using Spatial Regression (2024)
+### 10. Analyzing Poverty Rates in North Sumatra Using Spatial Regression (2024)
 *Spatial Statistics · Regression Modeling*
 
 - Compared Spatial Error Model (SEM), Spatial Autoregressive Model (SAR), and Spatial Autoregressive Moving Average (SARMA) to examine factors associated with the poverty rate.
 
-### 10. Forecasting Transjakarta Passenger Numbers Using Autoregressive Distributed Lag (2024)
+### 11. Forecasting Transjakarta Passenger Numbers Using Autoregressive Distributed Lag (2024)
 *Time Series · Econometrics · Forecasting*
 
 - Applied an Autoregressive Distributed Lag (ARDL) model to forecast Transjakarta passenger numbers and evaluate the potential impact of MRT routes.
 
-### 11. Discovering Purchasing Patterns in West Java Using Apriori (2024)
+### 12. Discovering Purchasing Patterns in West Java Using Apriori (2024)
 *Data Mining · Association Rule Mining · Dashboard Development*
 
 - Applied the Apriori algorithm to identify product associations and purchasing patterns in West Java, supporting data-driven insights into consumer behavior.

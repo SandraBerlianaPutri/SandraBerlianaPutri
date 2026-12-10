@@ -10,6 +10,38 @@ Statistics and Data Science graduate from IPB University with experience in **go
 Bachelor's Degree in Statistics and Data Science · 2022–2026  
 GPA: 3.90/4.00
 
+## Professional Experience
+
+### PT Penerbit Erlangga
+*Intern – HR Assistant | Oct 2026 - Jan 2027*
+
+- Developed an interactive Power BI dashboard to visualize employee data and support HR reporting, workforce monitoring, and data-driven decision-making.
+- Managed employee attendance, prepared certificates and official letters, and handled HR documentation and general office administration.
+
+### Ministry of Industry of the Republic of Indonesia
+*Intern — Directorate of Industrial Resource Access and International Promotion (ASDIPI) | Sep 2025 – Nov 2025*
+
+- Collected and analyzed economic data (GDP, export, import, manufacturing PMI, industry confidence index) to support sectoral policy and planning analysis.
+- Wrote 5 chapters of the 2025–2029 Renstra (Strategic Plan) report and processed Q3 2025 performance data into Bappenas' e-monev system, supporting government performance monitoring and reporting.
+
+### Human Development Index (HDI) Analysis at the Subdistrict Level in Depok City
+*Research Project Assistant — Statistics and Data Science Study Program, IPB University | Jun 2026 – Oct 2026*
+
+- Supported survey implementation through questionnaire preparation, data processing, and coordination with designated contact persons (PICs).
+- Processed and analyzed survey data using statistical programming to support HDI calculations.
+- Contributed to preliminary, interim, and final research reports.
+
+### Data Consultant
+*Freelance | May 2024 - Present*
+
+- Completed 130+ data analysis projects for students and researchers using R, Python, SPSS, and SmartPLS.
+- Understood client needs, chose the right analysis methods, and explained the results in simple terms.
+
+### Mathematics and Calculus Tutor
+*Freelance | Sep 2022 – Jun 2026*
+
+- Tutored 600+ students in mathematics and calculus through individual and group sessions.
+
 ## Publications
 
 - *Factors Affecting the Food Security Index in East Nusa Tenggara Province Using Panel Data Analysis* — JSTAR, 2026.
@@ -72,63 +104,37 @@ GPA: 3.90/4.00
 
 - Applied the Apriori algorithm to identify product associations and purchasing patterns in West Java, supporting data-driven insights into consumer behavior.
 
-## Professional Experience
-
-### Ministry of Industry of the Republic of Indonesia
-*Intern — Directorate of Industrial Resource Access and International Promotion (ASDIPI) | Sep 2025 – Nov 2025*
-
-- Collected and analyzed economic indicators, including GDP, exports, imports, Manufacturing PMI, and the Industry Confidence Index, to support industrial policy and planning.
-- Contributed to five chapters of the 2025–2029 Strategic Plan (Renstra) and entered Q3 2025 performance data into Bappenas' e-Monev system for government performance monitoring and reporting.
-
-### Human Development Index (HDI) Analysis at the Subdistrict Level in Depok City
-*Research Project Assistant — Statistics and Data Science Study Program, IPB University | Jun 2026 – Oct 2026*
-
-- Supported survey implementation through questionnaire preparation, data processing, and coordination with designated contact persons (PICs).
-- Processed and analyzed survey data using statistical programming to support HDI calculations.
-- Contributed to preliminary, interim, and final research reports.
-
-### Mathematics and Calculus Tutor
-*Freelance | Sep 2022 – Jun 2026*
-
-- Tutored 600+ students in mathematics and calculus through individual and group sessions.
-- Developed clear, structured learning materials tailored to students' learning needs.
-
 ## Organizational Experience
 
 ### Gamma Sigma Beta — Statistics Professional Association
 *Data Analytics Staff | Jan 2024 – Dec 2025*
 
-- Served as a data consultant for 17 clients, primarily students, by identifying data needs, developing analytical approaches, and providing recommendations.
-- Designed competition questions and supported the Statistics Analysis Competition (SAC) at Gammafest, a national-level statistics competition with 60+ participants.
-- Organized Python training programs and prepared pre-class assessments and scoring for 50+ participants.
-- Supported the organization of statistical seminars attended by 800+ participants.
+- Worked as data consultant for 17 clients, mostly students and few from the general public, identifying their data needs, developing processing approaches, and providing recommendations.
+- Designed competition questions and supported the organization of Statistics Analysis Competition (SAC) Gammafest, a national-level statistics competition with 60+ participants.
+- Organized Python training programs, then prepared pre-class tests and scoring for 50+ attendees.
+- Supported the organization of statistical seminars with 800+ participants
 
 ### IPB Mengajar
 *Secretary, Service and Teaching Division | Jan 2023 – Nov 2023*
 
-- Taught mathematics across three educational levels and supported learning programs for 30+ students.
-- Managed correspondence, meeting minutes, activity reports, teaching administration, and program documentation to support effective coordination.
+- Taught mathematics 30+ students across 3 education levels while managing division correspondence, meeting minutes, and program reports.
+
+### Pesta Sains Nasional
+*Secretary, Service and Teaching Division | May 2024 - Oct 2024*
+
+- Automated the creation of 300+ invitation letters and 30+ certificates using programming, streamlining large-scale event administration
 
 ## Honors & Awards
 
 - **Erlangga Scholarship Awardee** — 2025
 - **Semifinalist**, ANAVA Statistics Olympiad — 2025
 - **Top 4 Finalist**, SPSS Statistics Olympiad — 2024
-- **Gold Medalist**, Mathematics OLIMNASI — 2024
-- **Gold Medalist**, Mathematics RSCI — 2024
+- **Gold Medalist**, Mathematics OLIMNASI and RSCI — 2024
 - **1st Place and 2nd Place**, Mathematics National Science Competition at the Regency Level (KSN-K) — 2021 and 2020
-
-## Volunteer Experience
-
-### Pesta Sains Nasional
-*Secretary, Secretariat Division | May 2024 – Oct 2024*
-
-- Automated the generation of 300+ invitation letters and 30+ certificates using programming, streamlining event administration.
-- Managed correspondence, documentation, and scheduling to support event coordination and execution.
 
 ## Technical Skills
 
-**Programming & Data Analysis:** R, Python, SQL, SAS, SPSS
+**Programming & Data Analysis:** R, Python, SQL, SAS, SPSS, Power BI
 
 **Statistical & Analytical Tools:** Minitab, EViews, SmartPLS, Microsoft Excel
 

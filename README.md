@@ -44,8 +44,9 @@ GPA: 3.90/4.00
 
 ## Publications
 
-- *Factors Affecting the Food Security Index in East Nusa Tenggara Province Using Panel Data Analysis* — JSTAR, 2026.
-- *Training on California Lemon Processing to Enhance Agricultural Value Addition in Ngambarsari Village, Wonogiri* — Jurnal Pusat Inovasi Masyarakat, 2025.
+- *Personality Classification of Introverts and Extroverts Using Logistic Regression with Gradient Descent Optimization* - MIMS, 2026. (https://mims.journal.unej.ac.id/article/view/60001/pdf)
+- *Factors Affecting the Food Security Index in East Nusa Tenggara Province Using Panel Data Analysis* — JSTAR, 2026. (https://jstar.id/ojs/index.php/JSTAR/article/view/140/87)
+- *Training on California Lemon Processing to Enhance Agricultural Value Addition in Ngambarsari Village, Wonogiri* — Jurnal Pusat Inovasi Masyarakat, 2025. (https://journal.ipb.ac.id/pim/article/view/67969/31944)
 
 ## Selected Projects
 

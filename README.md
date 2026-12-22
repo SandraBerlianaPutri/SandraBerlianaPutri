@@ -28,8 +28,8 @@ GPA: 3.90/4.00
 *Research Project Assistant — Statistics and Data Science Study Program, IPB University | Jun 2026 – Oct 2026*
 
 - Supported survey implementation through questionnaire preparation, data processing, and coordination with designated contact persons (PICs).
-- Processed and analyzed survey data using statistical programming to support HDI calculations.
-- Contributed to preliminary, interim, and final research reports.
+- Processed and analyzed data using Python and Excel to support HDI calculations.
+Contributed to the preparation of preliminary, interim, and final reports using LaTeX.
 
 ### Data Consultant
 *Freelance | May 2024 - Present*

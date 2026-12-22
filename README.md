@@ -29,7 +29,7 @@ GPA: 3.90/4.00
 
 - Supported survey implementation through questionnaire preparation, data processing, and coordination with designated contact persons (PICs).
 - Processed and analyzed data using Python and Excel to support HDI calculations.
-Contributed to the preparation of preliminary, interim, and final reports using LaTeX.
+- Contributed to the preparation of preliminary, interim, and final reports using LaTeX.
 
 ### Data Consultant
 *Freelance | May 2024 - Present*
